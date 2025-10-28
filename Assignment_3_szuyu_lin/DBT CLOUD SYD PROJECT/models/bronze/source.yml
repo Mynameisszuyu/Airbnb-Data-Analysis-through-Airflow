@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+
+    tables:
+      - name: census_g01_raw
+      - name: census_g02_raw
+      - name: listings_05_2020_raw
+      - name: listings_06_2020_raw
+      - name: listings_07_2020_raw
+      - name: listings_08_2020_raw
+      - name: listings_09_2020_raw
+      - name: listings_10_2020_raw
+      - name: listings_11_2020_raw
+      - name: listings_12_2020_raw
+      - name: listings_01_2021_raw
+      - name: listings_02_2021_raw
+      - name: listings_03_2021_raw
+      - name: listings_04_2021_raw
+      - name: nsw_lga_code_raw
+      - name: nsw_lga_suburb_raw

@@ -1,0 +1,34 @@
+name: "airbnb_syd"
+version: "1.0.0"
+config-version: 2
+profile: "airbnb_syd"
+
+# Postgres should render schema.table (no database)
+quoting:
+  database: false
+  schema: true
+  identifier: true
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+
+models:
+  airbnb_syd:
+    silver:   { +schema: silver }     
+    gold:     { +schema: gold }
+    
+
+# keep snapshots configured, but we WON'T run them yet
+snapshots:
+  airbnb_syd:
+    +target_schema: silver
+    +enabled: true
+
+# vars used in SQL (safe defaults)
+vars:
+  hosts_updated_at_col: updated_at       # used by snp_hosts (from hosts_staging)
+  listings_updated_at_col: updated_at 
+  scale_factor: 11000
